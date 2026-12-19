@@ -24,7 +24,7 @@ Assuming that the GitHub token secret is stored as `ghtoken`, OSC access token a
   -o ConfigService=authadaptconfig
 ```
 
-As an example we have a basic auth adapter for an [HLS Stream Monitor](https://app.osaas.io/dashboard/service/eyevinn-hls-monitor) instance named `test`.
+As an example we have a basic auth adapter for an [HLS Stream Monitor](https://www.liivo.ai/service/eyevinn-hls-monitor.html) instance named `test`.
 
 ```bash
 % curl -u myuser:changeme https://eyevinnlab-myadapter.eyevinn-web-runner.auto.prod.osaas.io/test/metrics
